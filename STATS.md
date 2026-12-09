@@ -4,6 +4,7 @@ Log of historical snapshot metrics recorded during every automated update cycle.
 
 | Timestamp (UTC) | Total Offline Nodes | Unique ASNs | Breakdown (Exits / Non-Exits) |
 | :--- | :--- | :--- | :--- |
+| 2026-12-09 21:28:37 UTC | **664** | `322` | 144 exits + 520 non-exits |
 | 2026-12-09 17:24:36 UTC | **653** | `323` | 138 exits + 515 non-exits |
 | 2026-12-09 15:01:54 UTC | **664** | `332` | 144 exits + 520 non-exits |
 | 2026-12-09 13:24:52 UTC | **637** | `321` | 138 exits + 499 non-exits |
