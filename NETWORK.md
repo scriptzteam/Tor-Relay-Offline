@@ -2,53 +2,51 @@
 
 Aggregated summary of currently offline Tor nodes (`running: false`) grouped by their Autonomous System Network, sorted by total offline relay count.
 
-- **Last Updated:** 2026-12-27 10:03:04 UTC
-- **Total Offline Nodes:** `555`
-- **Total Unique ASNs:** `286`
+- **Last Updated:** 2026-12-27 16:54:28 UTC
+- **Total Offline Nodes:** `556`
+- **Total Unique ASNs:** `280`
 
 ## 🌐 ASN Distribution Table
 
 | ASN Number | ASN Name | Country | Total Offline Relays |
 | :--- | :--- | :--- | :--- |
 | `AS52048` | SIA RixHost | `LV` | **23** (15 exits + 8 non) |
-| `AS36352` | HostPapa | `US` | **22** (10 exits + 12 non) |
+| `AS36352` | HostPapa | `US` | **21** (9 exits + 12 non) |
 | `AS200651` | FlokiNET ehf | `RO` | **16** (16 exits + 0 non) |
-| `AS3209` | Vodafone GmbH | `DE` | **13** (0 exits + 13 non) |
-| `AS3320` | Deutsche Telekom AG | `DE` | **12** (0 exits + 12 non) |
+| `AS3209` | Vodafone GmbH | `DE` | **14** (0 exits + 14 non) |
+| `AS3320` | Deutsche Telekom AG | `DE` | **11** (0 exits + 11 non) |
 | `AS197540` | netcup GmbH | `DE` | **11** (0 exits + 11 non) |
 | `AS213438` | ColocaTel Inc. | `NL` | **8** (6 exits + 2 non) |
+| `AS201409` | HOSTSHIELD LTD | `GB` | **8** (0 exits + 8 non) |
+| `AS7922` | Comcast Cable Communications, LLC | `US` | **7** (0 exits + 7 non) |
 | `AS30893` | No ACK Group Holding AB | `SE` | **7** (7 exits + 0 non) |
-| `AS8560` | IONOS SE | `GB` | **6** (0 exits + 6 non) |
-| `AS7922` | Comcast Cable Communications, LLC | `US` | **6** (0 exits + 6 non) |
+| `AS8560` | IONOS SE | `DE` | **6** (0 exits + 6 non) |
 | `AS7303` | Unknown ASN | `AR` | **6** (5 exits + 1 non) |
-| `AS60781` | LeaseWeb Netherlands B.V. | `NL` | **6** (3 exits + 3 non) |
 | `AS399629` | BL Networks | `US` | **6** (5 exits + 1 non) |
+| `AS8560` | IONOS SE | `GB` | **5** (0 exits + 5 non) |
 | `AS51396` | Pfcloud UG (haftungsbeschrankt) | `SI` | **5** (0 exits + 5 non) |
 | `AS3215` | Orange S.A. | `FR` | **5** (0 exits + 5 non) |
 | `AS31898` | Oracle Corporation | `US` | **5** (0 exits + 5 non) |
 | `AS12322` | Free SAS | `FR` | **5** (0 exits + 5 non) |
 | `AS8708` | RCS & RDS SA | `RO` | **4** (0 exits + 4 non) |
+| `AS8473` | Bahnhof AB | `DK` | **4** (0 exits + 4 non) |
+| `AS701` | Verizon Business | `US` | **4** (2 exits + 2 non) |
 | `AS60404` | The Infrastructure Group B.V. | `NL` | **4** (1 exits + 3 non) |
+| `AS51167` | Contabo GmbH | `DE` | **4** (0 exits + 4 non) |
 | `AS30722` | Fastweb SpA | `IT` | **4** (0 exits + 4 non) |
 | `AS24961` | WIIT AG | `DE` | **4** (0 exits + 4 non) |
 | `AS24940` | Hetzner Online GmbH | `FI` | **4** (0 exits + 4 non) |
 | `AS24940` | Hetzner Online GmbH | `DE` | **4** (1 exits + 3 non) |
-| `AS211507` | Julian Achter | `FI` | **4** (1 exits + 3 non) |
 | `AS210558` | 1337 Services GmbH | `NL` | **4** (4 exits + 0 non) |
 | `AS20473` | The Constant Company, LLC | `NL` | **4** (0 exits + 4 non) |
 | `AS20115` | Charter Communications LLC | `US` | **4** (0 exits + 4 non) |
-| `AS16276` | OVH SAS | `FR` | **4** (0 exits + 4 non) |
 | `AS16125` | UAB "Cherry Servers" | `LT` | **4** (0 exits + 4 non) |
 | `AS8560` | IONOS SE | `US` | **3** (2 exits + 1 non) |
-| `AS8560` | IONOS SE | `DE` | **3** (0 exits + 3 non) |
 | `AS8151` | Unknown ASN | `MX` | **3** (2 exits + 1 non) |
-| `AS701` | Verizon Business | `US` | **3** (2 exits + 1 non) |
-| `AS7018` | AT&T Enterprises, LLC | `US` | **3** (0 exits + 3 non) |
 | `AS63949` | Akamai Technologies, Inc. | `US` | **3** (0 exits + 3 non) |
 | `AS6192` | University of California, Davis | `US` | **3** (0 exits + 3 non) |
-| `AS58212` | dataforest GmbH | `DE` | **3** (0 exits + 3 non) |
+| `AS60781` | LeaseWeb Netherlands B.V. | `NL` | **3** (1 exits + 2 non) |
 | `AS53667` | FranTech Solutions | `US` | **3** (1 exits + 2 non) |
-| `AS51167` | Contabo GmbH | `DE` | **3** (0 exits + 3 non) |
 | `AS44925` | 1984 ehf | `IS` | **3** (0 exits + 3 non) |
 | `AS3462` | Chunghwa Telecom Co., Ltd. | `TW` | **3** (0 exits + 3 non) |
 | `AS3292` | TDC Holding A/S | `DK` | **3** (0 exits + 3 non) |
@@ -56,22 +54,26 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS214677` | Matteo Martelloni trading as DELUXHOST | `NL` | **3** (1 exits + 2 non) |
 | `AS213887` | WAIcore Ltd | `DE` | **3** (0 exits + 3 non) |
 | `AS211619` | MAXKO d.o.o. | `BG` | **3** (3 exits + 0 non) |
+| `AS211507` | Julian Achter | `FI` | **3** (1 exits + 2 non) |
 | `AS211019` | Moula World LLC | `NL` | **3** (2 exits + 1 non) |
 | `AS207569` | I-SERVERS LTD | `CZ` | **3** (3 exits + 0 non) |
+| `AS20473` | The Constant Company, LLC | `US` | **3** (0 exits + 3 non) |
 | `AS20473` | The Constant Company, LLC | `GB` | **3** (0 exits + 3 non) |
 | `AS199950` | HJELM ENTERPRISES AB | `SE` | **3** (0 exits + 3 non) |
+| `AS16276` | OVH SAS | `FR` | **3** (0 exits + 3 non) |
+| `AS15435` | DELTA Fiber Nederland B.V. | `NL` | **3** (0 exits + 3 non) |
+| `AS1136` | KPN B.V. | `NL` | **3** (0 exits + 3 non) |
 | `AS8412` | T-Mobile Austria GmbH | `AT` | **2** (0 exits + 2 non) |
+| `AS7018` | AT&T Enterprises, LLC | `US` | **2** (0 exits + 2 non) |
+| `AS6805` | Telefonica Germany GmbH & Co.OHG | `DE` | **2** (0 exits + 2 non) |
 | `AS63949` | Akamai Technologies, Inc. | `JP` | **2** (1 exits + 1 non) |
 | `AS6167` | Verizon Business | `US` | **2** (2 exits + 0 non) |
-| `AS6128` | Cablevision Systems Corp. | `US` | **2** (0 exits + 2 non) |
-| `AS60729` | Stiftung Erneuerbare Freiheit | `DE` | **2** (2 exits + 0 non) |
 | `AS58224` | Iran Telecommunication Company PJS | `IR` | **2** (0 exits + 2 non) |
-| `AS5617` | Orange Polska Spolka Akcyjna | `PL` | **2** (0 exits + 2 non) |
+| `AS58212` | dataforest GmbH | `DE` | **2** (0 exits + 2 non) |
 | `AS5483` | Magyar Telekom Plc. | `HU` | **2** (0 exits + 2 non) |
 | `AS5410` | Bouygues Telecom SA | `FR` | **2** (1 exits + 1 non) |
 | `AS51852` | Private Layer INC | `CH` | **2** (1 exits + 1 non) |
 | `AS51724` | Flynet Ltd | `RU` | **2** (0 exits + 2 non) |
-| `AS4766` | Korea Telecom | `KR` | **2** (1 exits + 1 non) |
 | `AS47583` | Hostinger Operations UAB | `US` | **2** (0 exits + 2 non) |
 | `AS42708` | Glesys AB | `SE` | **2** (0 exits + 2 non) |
 | `AS41075` | ATW Internet Kft. | `HU` | **2** (2 exits + 0 non) |
@@ -82,14 +84,15 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS3303` | Swisscom (Schweiz) AG | `CH` | **2** (0 exits + 2 non) |
 | `AS329325` | Maxko for Gaming Development | `ZA` | **2** (2 exits + 0 non) |
 | `AS329184` | Host Africa (Pty) Ltd | `ZA` | **2** (1 exits + 1 non) |
+| `AS3269` | Telecom Italia S.p.A. | `IT` | **2** (0 exits + 2 non) |
 | `AS31898` | Oracle Corporation | `SE` | **2** (0 exits + 2 non) |
 | `AS31898` | Oracle Corporation | `NL` | **2** (0 exits + 2 non) |
 | `AS28573` | Unknown ASN | `BR` | **2** (1 exits + 1 non) |
 | `AS215114` | Stevan Durand--L'Hours t/a SLBCLOUD | `FR` | **2** (2 exits + 0 non) |
 | `AS214481` | Wojciech Czapkowicz | `NL` | **2** (0 exits + 2 non) |
+| `AS212238` | Datacamp Limited | `US` | **2** (0 exits + 2 non) |
 | `AS210558` | 1337 Services GmbH | `US` | **2** (0 exits + 2 non) |
 | `AS210558` | 1337 Services GmbH | `PL` | **2** (2 exits + 0 non) |
-| `AS20473` | The Constant Company, LLC | `US` | **2** (0 exits + 2 non) |
 | `AS20473` | The Constant Company, LLC | `SG` | **2** (0 exits + 2 non) |
 | `AS20473` | The Constant Company, LLC | `DE` | **2** (0 exits + 2 non) |
 | `AS200651` | FlokiNET ehf | `FI` | **2** (2 exits + 0 non) |
@@ -99,19 +102,15 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS16276` | OVH SAS | `IT` | **2** (0 exits + 2 non) |
 | `AS16276` | OVH SAS | `CA` | **2** (0 exits + 2 non) |
 | `AS16019` | Vodafone Czech Republic a.s. | `CZ` | **2** (2 exits + 0 non) |
-| `AS15435` | DELTA Fiber Nederland B.V. | `NL` | **2** (0 exits + 2 non) |
 | `AS14061` | DigitalOcean, LLC | `DE` | **2** (0 exits + 2 non) |
 | `AS12735` | TurkNet Iletisim Hizmetleri A.S. | `TR` | **2** (0 exits + 2 non) |
-| `AS1257` | Tele2 Sverige AB | `SE` | **2** (0 exits + 2 non) |
-| `AS12479` | Orange Espagne SA | `ES` | **2** (0 exits + 2 non) |
 | `AS11492` | CABLE ONE, INC. | `US` | **2** (0 exits + 2 non) |
-| `AS1136` | KPN B.V. | `NL` | **2** (0 exits + 2 non) |
 | `AS9790` | Two Degrees Mobile Limited | `NZ` | **1** (0 exits + 1 non) |
-| `AS9378` | JCOM Co., Ltd. | `JP` | **1** (0 exits + 1 non) |
 | `AS9318` | SK Broadband Co Ltd | `KR` | **1** (0 exits + 1 non) |
 | `AS9141` | P4 Sp. z o.o. | `PL` | **1** (0 exits + 1 non) |
 | `AS9009` | M247 Europe SRL | `JP` | **1** (1 exits + 0 non) |
-| `AS8881` | 1&1 Versatel GmbH | `DE` | **1** (0 exits + 1 non) |
+| `AS9008` | Visual Online S.A. | `LU` | **1** (1 exits + 0 non) |
+| `AS8767` | M-net Telekommunikations GmbH | `DE` | **1** (0 exits + 1 non) |
 | `AS8560` | IONOS SE | `FR` | **1** (0 exits + 1 non) |
 | `AS855` | Bell Canada | `CA` | **1** (0 exits + 1 non) |
 | `AS852` | TELUS Communications Inc. | `CA` | **1** (0 exits + 1 non) |
@@ -125,10 +124,8 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS7418` | Unknown ASN | `CL` | **1** (0 exits + 1 non) |
 | `AS6855` | Slovak Telekom, a.s. | `SK` | **1** (0 exits + 1 non) |
 | `AS6849` | JSC "Ukrtelecom" | `UA` | **1** (1 exits + 0 non) |
-| `AS6805` | Telefonica Germany GmbH & Co.OHG | `DE` | **1** (0 exits + 1 non) |
 | `AS6730` | Sunrise GmbH | `CH` | **1** (0 exits + 1 non) |
 | `AS6724` | Strato GmbH | `DE` | **1** (0 exits + 1 non) |
-| `AS63949` | Akamai Technologies, Inc. | `DE` | **1** (0 exits + 1 non) |
 | `AS63023` | GTHost | `US` | **1** (0 exits + 1 non) |
 | `AS62943` | Missouri Network Alliance, LLC | `US` | **1** (0 exits + 1 non) |
 | `AS62564` | LINVEO, LLC | `US` | **1** (0 exits + 1 non) |
@@ -136,11 +133,12 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS62000` | SERVERD SAS | `FR` | **1** (0 exits + 1 non) |
 | `AS61487` | Unknown ASN | `AR` | **1** (1 exits + 0 non) |
 | `AS61424` | eServer s.r.o. | `SK` | **1** (0 exits + 1 non) |
-| `AS60191` | Nowatel Sp. z o.o. | `PL` | **1** (0 exits + 1 non) |
+| `AS6128` | Cablevision Systems Corp. | `US` | **1** (0 exits + 1 non) |
 | `AS59729` | ROUTE 95 LLC | `BG` | **1** (0 exits + 1 non) |
 | `AS577` | Bell Canada | `CA` | **1** (0 exits + 1 non) |
 | `AS57717` | FiberXpress BV | `NL` | **1** (0 exits + 1 non) |
 | `AS57269` | DIGI SPAIN TELECOM S.A | `ES` | **1** (0 exits + 1 non) |
+| `AS5617` | Orange Polska Spolka Akcyjna | `PL` | **1** (0 exits + 1 non) |
 | `AS5607` | Sky UK Limited | `GB` | **1** (0 exits + 1 non) |
 | `AS55720` | Gigabit Hosting Sdn Bhd | `MY` | **1** (1 exits + 0 non) |
 | `AS553` | Universitaet Stuttgart | `DE` | **1** (0 exits + 1 non) |
@@ -161,8 +159,8 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS49683` | MASSIVEGRID LTD | `GB` | **1** (0 exits + 1 non) |
 | `AS48753` | AVA HOST SRL | `MD` | **1** (0 exits + 1 non) |
 | `AS48732` | Martial Duboc | `FR` | **1** (0 exits + 1 non) |
-| `AS48314` | Michael Sebastian Schinzel trading as IP-Projects GmbH & Co. KG | `DE` | **1** (0 exits + 1 non) |
 | `AS48282` | Hosting technology LTD | `RU` | **1** (0 exits + 1 non) |
+| `AS4766` | Korea Telecom | `KR` | **1** (1 exits + 0 non) |
 | `AS47583` | Hostinger International Limited | `MY` | **1** (0 exits + 1 non) |
 | `AS47583` | Hostinger International Limited | `LT` | **1** (0 exits + 1 non) |
 | `AS46690` | Southern New England Telephone Company and SNET America, Inc. | `US` | **1** (0 exits + 1 non) |
@@ -170,15 +168,14 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS44382` | Fiba Cloud Operation Company, LLC | `TR` | **1** (1 exits + 0 non) |
 | `AS43641` | SOLLUTIUM EU Sp z.o.o. | `NL` | **1** (1 exits + 0 non) |
 | `AS43513` | Sia Nano IT | `LV` | **1** (0 exits + 1 non) |
+| `AS43317` | SIA VEESP | `RU` | **1** (0 exits + 1 non) |
 | `AS42237` | Anastasiia Hein | `SE` | **1** (0 exits + 1 non) |
-| `AS41608` | NextGenWebs, S.L. | `NL` | **1** (0 exits + 1 non) |
 | `AS400992` | ZhouyiSat Communications | `US` | **1** (0 exits + 1 non) |
 | `AS400897` | PETROSKY CLOUD LLC | `FR` | **1** (0 exits + 1 non) |
 | `AS400475` | Nuclearfallout Enterprises, Inc. | `US` | **1** (0 exits + 1 non) |
 | `AS400304` | Redoubt Networks | `US` | **1** (0 exits + 1 non) |
 | `AS399486` | 12651980 CANADA INC. | `US` | **1** (1 exits + 0 non) |
 | `AS398242` | Prentiss County Electric Power Association | `US` | **1** (0 exits + 1 non) |
-| `AS39608` | Lanet Network Ltd | `UA` | **1** (0 exits + 1 non) |
 | `AS395904` | Servury | `CA` | **1** (0 exits + 1 non) |
 | `AS395662` | OzarksGo, LLC | `US` | **1** (0 exits + 1 non) |
 | `AS394695` | PDR | `IN` | **1** (0 exits + 1 non) |
@@ -186,14 +183,13 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS39287` | Materialism s.r.l. | `SE` | **1** (0 exits + 1 non) |
 | `AS38195` | SUPERLOOP (AUSTRALIA) PTY LTD | `AU` | **1** (0 exits + 1 non) |
 | `AS36947` | Telecom Algeria | `DZ` | **1** (0 exits + 1 non) |
-| `AS34977` | PROCONO S.A. | `ES` | **1** (0 exits + 1 non) |
 | `AS34224` | Neterra Ltd. | `BG` | **1** (0 exits + 1 non) |
+| `AS33993` | UFO Hosting LLC | `RU` | **1** (0 exits + 1 non) |
 | `AS33915` | Vodafone Libertel B.V. | `NL` | **1** (0 exits + 1 non) |
 | `AS33588` | Charter Communications LLC | `US` | **1** (0 exits + 1 non) |
 | `AS33363` | Charter Communications LLC | `US` | **1** (0 exits + 1 non) |
 | `AS3301` | Telia Company AB | `SE` | **1** (0 exits + 1 non) |
 | `AS329007` | ELENDE - TECNOLOGIAS DE INFORMACAO - COMERCIO E SERVICOS, LDA | `AO` | **1** (0 exits + 1 non) |
-| `AS3269` | Telecom Italia S.p.A. | `IT` | **1** (0 exits + 1 non) |
 | `AS31898` | Oracle Corporation | `IN` | **1** (0 exits + 1 non) |
 | `AS29974` | Wightman Telecom | `CA` | **1** (0 exits + 1 non) |
 | `AS29802` | HIVELOCITY, Inc. | `US` | **1** (0 exits + 1 non) |
@@ -235,18 +231,17 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS210644` | AEZA GROUP LLC | `RU` | **1** (1 exits + 0 non) |
 | `AS210558` | 1337 Services GmbH | `HK` | **1** (0 exits + 1 non) |
 | `AS209847` | WorkTitans B.V. | `NZ` | **1** (1 exits + 0 non) |
+| `AS20857` | Signet B.V. | `NL` | **1** (0 exits + 1 non) |
 | `AS208226` | Ouiheberg SARL | `FR` | **1** (0 exits + 1 non) |
 | `AS208226` | OUIHEBERG SARL | `US` | **1** (0 exits + 1 non) |
 | `AS208172` | Proton AG | `DE` | **1** (0 exits + 1 non) |
 | `AS207841` | Inferno Communications Ltd | `GB` | **1** (1 exits + 0 non) |
 | `AS207728` | EUROHOSTER Ltd. | `US` | **1** (0 exits + 1 non) |
-| `AS207656` | Epinatura LLC | `UA` | **1** (1 exits + 0 non) |
 | `AS206996` | ZAP-Hosting GmbH | `DE` | **1** (0 exits + 1 non) |
 | `AS206788` | Razvan Zeces | `RO` | **1** (0 exits + 1 non) |
 | `AS20676` | Plusnet GmbH | `DE` | **1** (0 exits + 1 non) |
 | `AS205775` | NEON CORE NETWORK LLC | `BZ` | **1** (1 exits + 0 non) |
 | `AS205759` | Ghosty Networks LLC | `UA` | **1** (0 exits + 1 non) |
-| `AS205397` | 69HOST LLC | `SC` | **1** (1 exits + 0 non) |
 | `AS205090` | FIRST SERVER LIMITED | `RU` | **1** (0 exits + 1 non) |
 | `AS20473` | The Constant Company, LLC | `FR` | **1** (0 exits + 1 non) |
 | `AS20473` | The Constant Company, LLC | `CL` | **1** (0 exits + 1 non) |
@@ -257,13 +252,12 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS202870` | Dimensione S.r.l. | `IT` | **1** (0 exits + 1 non) |
 | `AS202422` | G-Core Labs S.A. | `AZ` | **1** (1 exits + 0 non) |
 | `AS202306` | HOSTGLOBAL.PLUS LTD | `GB` | **1** (0 exits + 1 non) |
-| `AS201838` | Community Fibre Limited | `GB` | **1** (0 exits + 1 non) |
 | `AS200950` | Calibour Limited | `DE` | **1** (0 exits + 1 non) |
 | `AS200052` | Feral.io Ltd | `NL` | **1** (0 exits + 1 non) |
 | `AS199654` | Oxide Group Limited | `US` | **1** (0 exits + 1 non) |
 | `AS198037` | SPACECORE SOLUTION LTD | `DE` | **1** (0 exits + 1 non) |
-| `AS197922` | Techcrea Solutions SAS | `FR` | **1** (0 exits + 1 non) |
 | `AS197769` | VPS Dedicated LLC | `US` | **1** (1 exits + 0 non) |
+| `AS197423` | Jotel d.o.o. | `RS` | **1** (0 exits + 1 non) |
 | `AS196883` | MT SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA | `PL` | **1** (0 exits + 1 non) |
 | `AS17858` | LG POWERCOMM | `KR` | **1** (1 exits + 0 non) |
 | `AS17551` | Anycast Holdings Pty Ltd | `AU` | **1** (0 exits + 1 non) |
@@ -279,15 +273,15 @@ Aggregated summary of currently offline Tor nodes (`running: false`) grouped by 
 | `AS14061` | DigitalOcean, LLC | `AU` | **1** (0 exits + 1 non) |
 | `AS138915` | Kaopu Cloud HK Limited | `AE` | **1** (0 exits + 1 non) |
 | `AS138754` | Kerala Vision Broad Band Private Limited | `IN` | **1** (0 exits + 1 non) |
-| `AS137967` | Digicon Telecommunication Ltd | `BD` | **1** (1 exits + 0 non) |
 | `AS136258` | BrainStorm Network, Inc | `CH` | **1** (1 exits + 0 non) |
 | `AS134677` | Dromatics Systems Pte Ltd | `JP` | **1** (0 exits + 1 non) |
 | `AS132203` | Shenzhen Tencent Computer Systems Company Limited | `HK` | **1** (1 exits + 0 non) |
+| `AS132115` | INDINET SERVICE PRIVATE LIMITED | `IN` | **1** (0 exits + 1 non) |
 | `AS13170` | Kaisanet Oy | `FI` | **1** (0 exits + 1 non) |
-| `AS13036` | T-Mobile Czech Republic a.s. | `CZ` | **1** (0 exits + 1 non) |
 | `AS13030` | Init7 (Switzerland) Ltd. | `CH` | **1** (0 exits + 1 non) |
 | `AS12876` | Scaleway SAS | `FR` | **1** (0 exits + 1 non) |
 | `AS12874` | Fastweb SpA | `IT` | **1** (0 exits + 1 non) |
+| `AS1257` | Tele2 Sverige AB | `SE` | **1** (0 exits + 1 non) |
 | `AS12430` | VODAFONE ESPANA S.A.U. | `ES` | **1** (0 exits + 1 non) |
 | `AS12312` | ecotel communication ag | `DE` | **1** (0 exits + 1 non) |
 | `AS12302` | Vodafone Romania S.A. | `RO` | **1** (0 exits + 1 non) |
